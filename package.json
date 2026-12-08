@@ -1,0 +1,14 @@
+{
+  "name": "ai-wrapped",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.20 preview",
+    "check": "npx --yes hyperframes@0.10.20 check",
+    "render": "npx --yes hyperframes@0.10.20 render",
+    "share": "npx --yes hyperframes@0.10.20 share"
+  },
+  "dependencies": {
+    "hyperframes": "0.10.20"
+  }
+}

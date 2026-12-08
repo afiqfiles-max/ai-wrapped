@@ -1,0 +1,14 @@
+node_modules/
+index.html
+compositions/
+renders/
+.hyperframes/
+data/wrapped.json
+data/FACTS.md
+assets/user/*
+!assets/user/.gitkeep
+assets/music/_clip.wav
+__pycache__/
+*.mp4
+PRD.md
+.venv/
